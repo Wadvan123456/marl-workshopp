@@ -1,0 +1,5 @@
+public/
+.env
+__pycache__/
+results/
+

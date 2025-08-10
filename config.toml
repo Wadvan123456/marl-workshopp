@@ -1,0 +1,7 @@
+baseURL = "https://wadvan123456.github.io/marl-workshopp"
+title = "MARL Workshop — Reinforcement Learning Platform with Multi-Agent Systems"
+languageCode = "en-us"
+theme = "hugo-theme-learn"
+
+[params]
+  githubRepo = "wadvan123456/marl-workshopp"
